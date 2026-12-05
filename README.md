@@ -153,55 +153,6 @@ I'm an **AI & Data Science student** and passionate developer who loves explorin
 
 </div>
 
-<!--
-IMPORTANT: Configure GitHub Actions to generate the contribution snake.
-
-Create this file:
-.github/workflows/snake.yml
-
-Paste this workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: YashNawal
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-After adding the workflow:
-1. Open repository Settings.
-2. Go to Actions > General.
-3. Enable Read and write permissions.
-4. Run the workflow manually.
-5. The output branch will contain your contribution snake.
--->
-
 ---
 
 <!-- Featured Projects -->
@@ -209,19 +160,48 @@ After adding the workflow:
 
 <div align="center">
 
-<a href="https://github.com/YashNawal/PROJECT-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YashNawal&repo=PROJECT-1&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=0D1117" alt="Project 1"/>
-</a>
-<a href="https://github.com/YashNawal/PROJECT-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YashNawal&repo=PROJECT-2&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=0D1117" alt="Project 2"/>
-</a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/YashNawal/PROJECT-3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YashNawal&repo=PROJECT-3&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=0D1117" alt="Project 3"/>
-</a>
-<a href="https://github.com/YashNawal/PROJECT-4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YashNawal&repo=PROJECT-4&hide_border=true&title_color=EF93C4&text_color=F8BBD0&icon_color=FF69B4&bg_color=0D1117" alt="Project 4"/>
-</a>
+### 🤖 [Codebase Q&A Assistant](https://github.com/YashNawal/Codebase-Q-A-Assistant-)
+AI-powered assistant for querying and understanding codebases.
+
+![Python](https://img.shields.io/badge/Python-EF93C4?style=flat-square&logo=python&logoColor=1A1B27)
+[![Stars](https://img.shields.io/github/stars/YashNawal/Codebase-Q-A-Assistant-?style=flat-square&color=FF69B4&labelColor=1A1B27)](https://github.com/YashNawal/Codebase-Q-A-Assistant-/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [API Rate Limiting & Abuse Detection Engine](https://github.com/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine)
+Real-time API rate limiting and abuse detection engine.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F8BBD0?style=flat-square&logo=javascript&logoColor=1A1B27)
+[![Stars](https://img.shields.io/github/stars/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine?style=flat-square&color=FF69B4&labelColor=1A1B27)](https://github.com/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine/stargazers)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 [AgriPulse App](https://github.com/YashNawal/AgriPulse-app)
+Cross-platform mobile application built with Flutter & Dart.
+
+![Dart](https://img.shields.io/badge/Dart-EF93C4?style=flat-square&logo=dart&logoColor=1A1B27)
+[![Stars](https://img.shields.io/github/stars/YashNawal/AgriPulse-app?style=flat-square&color=FF69B4&labelColor=1A1B27)](https://github.com/YashNawal/AgriPulse-app/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚩 [FlagPulse](https://github.com/YashNawal/FlagPulse_yash)
+Feature flag and application control project built in JavaScript.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F8BBD0?style=flat-square&logo=javascript&logoColor=1A1B27)
+[![Stars](https://img.shields.io/github/stars/YashNawal/FlagPulse_yash?style=flat-square&color=FF69B4&labelColor=1A1B27)](https://github.com/YashNawal/FlagPulse_yash/stargazers)
+
+</td>
+</tr>
+</table>
 
 </div>
 
