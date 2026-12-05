@@ -115,9 +115,13 @@ I'm an **AI & Data Science student** and passionate developer who loves explorin
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YashNawal&show_icons=true&count_private=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Statistics"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashNawal&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
+<br/>
+
+<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos Per Language"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time"/>
 
 <br/><br/>
 
@@ -133,7 +137,7 @@ I'm an **AI & Data Science student** and passionate developer who loves explorin
 <div align="center">
 
 <a href="https://github.com/YashNawal">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YashNawal&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=EF93C4&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="GitHub Profile Details and Activity Graph"/>
 </a>
 
 </div>
