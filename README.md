@@ -1,305 +1,257 @@
+
+<!-- ===================================================== -->
+<!--                  PROFILE README                       -->
+<!--                  YASH NAWAL                            -->
+<!-- ===================================================== -->
+
+<!-- Responsive Light/Dark Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0077FF,100:00D9FF&height=220&section=header&text=YASH%20NAWAL&fontSize=65&fontColor=ffffff&fontAlignY=35&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0077FF,100:00D9FF&height=220&section=header&text=YASH%20NAWAL&fontSize=65&fontColor=ffffff&fontAlignY=35&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0077FF,100:00D9FF&height=220&section=header&text=YASH%20NAWAL&fontSize=65&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Yash Nawal Banner"/>
+</picture>
+
+<!-- Main Introduction -->
 <div align="center">
 
-<!-- ================= 1. CINEMATIC HEADER ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020409,25:050f24,50:0a2540,75:0284c7,100:00ff9d&height=280&section=header&text=YASH%20NAWAL&fontSize=64&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Full-Stack%20%26%20Flutter%20Developer%20%7C%20Gamer%20%26%20Rider&descAlignY=58&descSize=16&descFontColor=00f3ff&stroke=00f3ff&strokeWidth=1" alt="Yash Nawal Banner" />
+# Hey there, I'm Yash Nawal ⚡
+
+### 🎮 Developer | 🏍️ Rider | 💻 Tech Enthusiast | 🚀 Problem Solver
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Enthusiast+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Mobile+App+Developer+%F0%9F%93%B1;Gamer+%F0%9F%8E%AE+%26+Bike+Enthusiast+%F0%9F%8F%8D%EF%B8%8F;Always+Learning%2C+Always+Leveling+Up+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
 
 <br/>
 
-<!-- ================= 2. LIVE SYSTEM TELEMETRY PILLS ================= -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YashNawal&style=for-the-badge&color=0284c7&label=SYS_PROFILE_VIEWS&labelColor=020617" alt="Profile Views" />
-  &nbsp;
-  <a href="https://github.com/YashNawal">
-    <img src="https://img.shields.io/github/followers/YashNawal?label=FOLLOWERS&style=for-the-badge&color=00f3ff&labelColor=020617" alt="GitHub Followers" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/STATUS-CODING%20%26%20RIDING-00ff9d?style=for-the-badge&labelColor=020617" alt="Status" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20FULL%20STACK%20%7C%20FLUTTER-38bdf8?style=for-the-badge&labelColor=020617" alt="Focus" />
-</p>
-
-<!-- ================= 3. TYPEWRITER TERMINAL ================= -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3200&pause=1200&color=00FF9D&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=860&height=50&lines=AI+%26+Data+Science+Student+%7C+Full-Stack+%26+Flutter+Developer;Building+intelligent+systems%2C+web+apps+%26+cross-platform+mobile+apps;Exploring+Machine+Learning%2C+AWS+Cloud+%26+modern+architectures;Gamer+%F0%9F%8E%AE+%26+Bike+Enthusiast+%F0%9F%8F%8D%EF%B8%8F+%E2%80%94+Always+Leveling+Up;Turning+curiosity+into+creativity+and+ideas+into+impactful+projects." alt="Typing SVG" />
-
-</div>
-
----
-
-<!-- ================= 4. COMMAND CENTER HUD BANNER ================= -->
-<p align="center">
-  <img src="./banner.svg?v=1" alt="Developer Command Center HUD" width="100%" />
-</p>
-
-<!-- ================= 5. 3D HANGING LANYARD & TELEMETRY RADAR ================= -->
-<table border="0" width="100%" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="42%" align="center" valign="top">
-      <img src="./lanyard.svg?v=1" alt="Yash Nawal Hanging ID Badge" width="100%" />
-    </td>
-    <td width="58%" align="center" valign="top">
-      <img src="./stats.svg?v=1" alt="Developer Telemetry &amp; Radar" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<!-- ================= 6. ANIMATED FULL-STACK & AI PIPELINE ================= -->
-<p align="center">
-  <img src="./pipeline.svg?v=1" alt="AI, Full-Stack &amp; Mobile Pipeline Architecture" width="100%" />
-</p>
-
----
-
-<!-- ================= 4. DEVELOPER PROFILE & CORE FOCUS ================= -->
-<table border="0" width="100%" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="63%" valign="top">
-
-### 👨‍💻 System Profile: Yash Nawal
-
-I'm an **AI & Data Science student** (B.Tech) and passionate developer who loves exploring emerging technologies, gaming, riding bikes, and building impactful software.
-
-- 🎓 Pursuing **B.Tech in Artificial Intelligence & Data Science**
-- 💻 Building modern **Full Stack Web** & **Flutter Mobile** applications
-- 🤖 Exploring **Artificial Intelligence**, **Machine Learning** & **Computer Vision**
-- ☁️ Learning **AWS Cloud** and scalable backend architectures
-- 🎮 **Gamer** at heart — love competitive & strategy games
-- 🏍️ **Bike enthusiast** — always up for a ride and new adventures
-- 🚀 Love participating in hackathons and collaborative projects
-
-> *"Turning curiosity into creativity and ideas into impactful projects."*
-
-    </td>
-    <td width="37%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" style="border-radius: 10px;" alt="Developer Coding Animation" />
-      <br/><br/>
-      <code>⚡ CODE · RIDE · LEVEL UP ⚡</code>
-    </td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🤖 AI &amp; Data Science</h4>
-      <sub>Experimenting with TensorFlow, PyTorch, OpenCV, and Scikit-learn to turn data into intelligent solutions.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>💻 Full Stack &amp; Mobile</h4>
-      <sub>Crafting responsive React &amp; Tailwind web apps, Node.js/Flask APIs, and cross-platform Flutter apps.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🎮 Gamer &amp; Rider Mindset</h4>
-      <sub>Fast reflexes, strategic problem-solving, and the drive to keep pushing limits—both on the road and in code.</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- ================= 5. GITHUB CONTRIBUTION SNAKE ================= -->
-<div align="center">
-
-## 🐍 Contribution Snake
-<img src="https://raw.githubusercontent.com/YashNawal/YashNawal/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-
-</div>
-
----
-
-<!-- ================= 6. FLAGSHIP ENGINEERING REPOSITORIES ================= -->
-<div align="center">
-
-## 🚀 Featured Projects
-<sub>Explore featured AI tools, backend engines, and cross-platform mobile applications.</sub>
-<br/><br/>
-
-<table border="0" width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <br/>
-      <b>🤖 Codebase Q&amp;A Assistant</b><br/><br/>
-      <sub>AI-powered assistant for querying, indexing, and understanding complex codebases using natural language.</sub>
-      <br/><br/>
-      <code>Python</code> • <code>AI / LLM</code> • <code>Code Search</code>
-      <br/><br/>
-      <a href="https://github.com/YashNawal/Codebase-Q-A-Assistant-" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="View Source" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/YashNawal/Codebase-Q-A-Assistant-/stargazers" target="_blank">
-        <img src="https://img.shields.io/github/stars/YashNawal/Codebase-Q-A-Assistant-?style=flat-square&color=00ff9d&labelColor=020617" alt="Stars" />
-      </a>
-      <br/><br/>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <br/>
-      <b>🛡️ API Rate Limiting &amp; Abuse Detection Engine</b><br/><br/>
-      <sub>Real-time API rate limiting and abuse detection engine built to protect endpoints against traffic spikes and misuse.</sub>
-      <br/><br/>
-      <code>JavaScript</code> • <code>Node.js</code> • <code>Rate Limiting</code> • <code>Security</code>
-      <br/><br/>
-      <a href="https://github.com/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="View Source" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine/stargazers" target="_blank">
-        <img src="https://img.shields.io/github/stars/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine?style=flat-square&color=00ff9d&labelColor=020617" alt="Stars" />
-      </a>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <br/>
-      <b>🌱 AgriPulse App</b><br/><br/>
-      <sub>Cross-platform mobile application built with Flutter and Dart to deliver smart agriculture tools on the go.</sub>
-      <br/><br/>
-      <code>Flutter</code> • <code>Dart</code> • <code>Mobile App</code>
-      <br/><br/>
-      <a href="https://github.com/YashNawal/AgriPulse-app" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="View Source" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/YashNawal/AgriPulse-app/stargazers" target="_blank">
-        <img src="https://img.shields.io/github/stars/YashNawal/AgriPulse-app?style=flat-square&color=00ff9d&labelColor=020617" alt="Stars" />
-      </a>
-      <br/><br/>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <br/>
-      <b>🚩 FlagPulse</b><br/><br/>
-      <sub>Feature flag and dynamic application control system engineered in JavaScript for rapid, safe rollouts.</sub>
-      <br/><br/>
-      <code>JavaScript</code> • <code>Feature Flags</code> • <code>Web</code>
-      <br/><br/>
-      <a href="https://github.com/YashNawal/FlagPulse_yash" target="_blank">
-        <img src="https://img.shields.io/badge/Repo-View%20Source-38bdf8?style=flat-square&logo=github&logoColor=white" alt="View Source" />
-      </a>
-      &nbsp;
-      <a href="https://github.com/YashNawal/FlagPulse_yash/stargazers" target="_blank">
-        <img src="https://img.shields.io/github/stars/YashNawal/FlagPulse_yash?style=flat-square&color=00ff9d&labelColor=020617" alt="Stars" />
-      </a>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- ================= 7. CLASSIFIED TECH ARSENAL MATRIX ================= -->
-<div align="center">
-
-## 🛠️ Tech Arsenal Matrix
-
-<table width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>🎨 Languages &amp; Frontend</h4>
-      <img src="https://skillicons.dev/icons?i=python,java,kotlin,js,dart,react,tailwind,bootstrap,vite,html,css&theme=dark&perline=6" alt="Languages & Frontend" />
-      <br/><br/>
-      <sub>Python • Java • Kotlin • JavaScript • Dart • React • Tailwind CSS • Vite • HTML/CSS</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>⚙️ Backend &amp; Databases</h4>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,flask,mysql,mongodb,firebase&theme=dark&perline=6" alt="Backend & Databases" />
-      <br/><br/>
-      <sub>Node.js • Express • Flask • MySQL • MongoDB • Firebase</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h4>🤖 AI, ML &amp; Data Science</h4>
-      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=dark&perline=6" alt="AI and ML" />
-      <br/><br/>
-      <sub>TensorFlow • PyTorch • OpenCV • Scikit-learn</sub>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h4>📱 Mobile, Cloud &amp; Dev Tools</h4>
-      <img src="https://skillicons.dev/icons?i=flutter,androidstudio,aws,git,github,vscode,postman,figma&theme=dark&perline=6" alt="Mobile, Cloud & Tools" />
-      <br/><br/>
-      <sub>Flutter • Android Studio • AWS • Git • GitHub • VS Code • Postman • Figma</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- ================= 8. REAL-TIME TELEMETRY & ANALYTICS ================= -->
-<div align="center">
-
-## 📈 Real-Time GitHub Telemetry &amp; Analytics
-
-<p align="center">
-  <img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics" />
-  &nbsp;
-  <img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
-</p>
-
-<p align="center">
-  <img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos Per Language" />
-  &nbsp;
-  <img width="49%" src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YashNawal&theme=transparent&hide_border=true&ring=00ff9d&fire=00ff9d&currStreakLabel=38bdf8&sideLabels=00f3ff&dates=94a3b8&currStreakNum=00f3ff&sideNums=00ff9d" alt="GitHub Streak Statistics" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/YashNawal">
-    <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="GitHub Profile Details and Activity Graph" />
-  </a>
-</p>
-
-</div>
-
----
-
-<!-- ================= 9. AUTHENTICATED CONTACT DECK & QR ================= -->
-<div align="center">
-
-## 📡 Connect &amp; Comms Deck
-
-<br/>
-
-<p align="center">
-  <a href="https://www.linkedin.com/search/results/people/?keywords=Yash%20Nawal" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-00f3ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/yash_nawal_810/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@yash__nawal__810-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=020617" alt="Instagram" />
-  </a>
-  &nbsp;
-  <a href="mailto:yashsanjaynawal810@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Direct%20Inquiry-00ff9d?style=for-the-badge&logo=gmail&logoColor=020617&labelColor=020617" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/YashNawal" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20YashNawal-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=020617" alt="GitHub" />
-  </a>
-</p>
-
-<br/>
-
-<table border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="center" valign="middle" width="180">
-      <b>Scan for GitHub</b><br/><br/>
-      <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://github.com/YashNawal&color=00ff9d&bgcolor=020617&margin=8" alt="GitHub QR Code" width="140" style="border-radius: 8px;" />
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3500&pause=1200&color=00F3FF&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=540&height=50&lines=Thanks+for+visiting+my+GitHub+profile!;Open+to+collaboration%2C+hackathons+%26+new+opportunities.;If+you+like+my+work%2C+consider+dropping+a+star!" alt="Footer Typing" />
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/YashNawal">
+  <img src="https://img.shields.io/github/followers/YashNawal?label=Followers&style=for-the-badge&color=00D9FF&labelColor=0F172A" alt="GitHub Followers"/>
+</a>
+<a href="https://github.com/YashNawal?tab=repositories">
+  <img src="https://img.shields.io/github/stars/YashNawal?label=Stars&style=for-the-badge&color=0077FF&labelColor=0F172A" alt="GitHub Stars"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=YashNawal&label=Profile+Views&color=0077FF&style=for-the-badge" alt="Profile Views"/>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9d,25:0284c7,50:0a2540,75:050f24,100:020409&height=140&section=footer&text=%22Code.+Ride.+Level+Up.%22+-+Yash+Nawal&fontSize=15&fontColor=00ff9d&fontAlignY=68&reversal=true" alt="Footer Banner" />
+*"Turning curiosity into creativity and ideas into impactful projects."*
 
 </div>
+
+---
+
+<!-- About Me -->
+<h2 align="center">🎮 About Me</h2>
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+### Hey! I'm Yash Nawal 👨‍💻
+
+I'm an **AI & Data Science student** and passionate developer who loves exploring emerging technologies, gaming, riding bikes, and building high-impact software.
+
+- 🎓 Pursuing B.Tech in Artificial Intelligence & Data Science.
+- 💻 Interested in Full Stack & Mobile App Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🌐 Building modern and responsive web applications.
+- 📱 Developing cross-platform applications using Flutter.
+- ☁️ Exploring AWS Cloud and modern technologies.
+- 🎮 Gamer at heart — love competitive & strategy games.
+- 🏍️ Bike enthusiast — always up for a ride and new adventures.
+- 🚀 Love participating in hackathons and collaborative projects.
+
+**My Goal:** To build technology that solves real-world problems and makes a meaningful impact.
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Coding Animation"/>
+
+<br/><br/>
+
+**⚡ Code. Ride. Level Up. ⚡**
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- Tech Stack -->
+<h2 align="center">💻 Tech Stack & Tools</h2>
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,kotlin,js,dart,html,css&theme=dark" alt="Programming Languages"/>
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap,vite&theme=dark" alt="Frontend Technologies"/>
+
+### Backend Development & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mysql,mongodb,firebase&theme=dark" alt="Backend Technologies"/>
+
+### App Development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark" alt="App Development"/>
+
+### AI, ML & Data Science
+
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv,sklearn,pytorch&theme=dark" alt="AI and ML"/>
+
+### Cloud & Development Tools
+
+<img src="https://skillicons.dev/icons?i=aws,git,github,vscode,postman,figma&theme=dark" alt="Development Tools"/>
+
+</div>
+
+---
+
+<!-- GitHub Statistics -->
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+
+<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Statistics"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language"/>
+
+<br/>
+
+<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos Per Language"/>
+<img width="49%" src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YashNawal&theme=transparent&hide_border=true&ring=00D9FF&fire=0077FF&currStreakLabel=38BDF8&sideLabels=00D9FF&dates=94A3B8&currStreakNum=00D9FF&sideNums=38BDF8" alt="GitHub Streak Statistics"/>
+
+</div>
+
+---
+
+<!-- Activity Graph -->
+<h2 align="center">📈 Contribution Activity</h2>
+
+<div align="center">
+
+<a href="https://github.com/YashNawal">
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="GitHub Profile Details and Activity Graph"/>
+</a>
+
+</div>
+
+---
+
+<!-- Contribution Snake -->
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/YashNawal/YashNawal/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
+
+</div>
+
+---
+
+<!-- Featured Projects -->
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [Codebase Q&A Assistant](https://github.com/YashNawal/Codebase-Q-A-Assistant-)
+AI-powered assistant for querying and understanding codebases.
+
+![Python](https://img.shields.io/badge/Python-00D9FF?style=flat-square&logo=python&logoColor=0F172A)
+[![Stars](https://img.shields.io/github/stars/YashNawal/Codebase-Q-A-Assistant-?style=flat-square&color=0077FF&labelColor=0F172A)](https://github.com/YashNawal/Codebase-Q-A-Assistant-/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ [API Rate Limiting & Abuse Detection Engine](https://github.com/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine)
+Real-time API rate limiting and abuse detection engine.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-38BDF8?style=flat-square&logo=javascript&logoColor=0F172A)
+[![Stars](https://img.shields.io/github/stars/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine?style=flat-square&color=0077FF&labelColor=0F172A)](https://github.com/YashNawal/-Real-Time-API-Rate-Limiting-Abuse-Detection-Engine/stargazers)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 [AgriPulse App](https://github.com/YashNawal/AgriPulse-app)
+Cross-platform mobile application built with Flutter & Dart.
+
+![Dart](https://img.shields.io/badge/Dart-00D9FF?style=flat-square&logo=dart&logoColor=0F172A)
+[![Stars](https://img.shields.io/github/stars/YashNawal/AgriPulse-app?style=flat-square&color=0077FF&labelColor=0F172A)](https://github.com/YashNawal/AgriPulse-app/stargazers)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚩 [FlagPulse](https://github.com/YashNawal/FlagPulse_yash)
+Feature flag and application control project built in JavaScript.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-38BDF8?style=flat-square&logo=javascript&logoColor=0F172A)
+[![Stars](https://img.shields.io/github/stars/YashNawal/FlagPulse_yash?style=flat-square&color=0077FF&labelColor=0F172A)](https://github.com/YashNawal/FlagPulse_yash/stargazers)
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- Connect With Me -->
+<h2 align="center">⚡ Let's Connect</h2>
+
+<div align="center">
+
+I'm always excited to connect with developers, collaborate on interesting projects, and explore new opportunities!
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/search/results/people/?keywords=Yash%20Nawal" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.instagram.com/yash_nawal_810/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-Follow-0F172A?style=for-the-badge&logo=instagram&logoColor=00D9FF" alt="Instagram"/>
+</a>
+
+<a href="mailto:yashsanjaynawal810@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-00D9FF?style=for-the-badge&logo=gmail&logoColor=0F172A" alt="Email"/>
+</a>
+
+<br/><br/>
+
+### 🎮 Open to Collaboration, Projects & Opportunities!
+
+</div>
+
+---
+
+<!-- Footer -->
+<div align="center">
+
+### 🏍️ Thanks for Visiting My Profile! 🎮
+
+**If you like my work, consider giving my repositories a ⭐**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0077FF,100:0F172A&height=120&section=footer&animation=fadeIn" width="100%" alt="Blue Waving Footer"/>
+
+**Built with ⚡ by Yash Nawal**
+
+</div>
+
+<!-- ===================================================== -->
+<!--                  END OF README                        -->
+<!-- ===================================================== -->
