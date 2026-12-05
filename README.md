@@ -25,6 +25,30 @@
 
 ---
 
+<!-- ================= 4. COMMAND CENTER HUD BANNER ================= -->
+<p align="center">
+  <img src="./banner.svg?v=1" alt="Developer Command Center HUD" width="100%" />
+</p>
+
+<!-- ================= 5. 3D HANGING LANYARD & TELEMETRY RADAR ================= -->
+<table border="0" width="100%" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="42%" align="center" valign="top">
+      <img src="./lanyard.svg?v=1" alt="Yash Nawal Hanging ID Badge" width="100%" />
+    </td>
+    <td width="58%" align="center" valign="top">
+      <img src="./stats.svg?v=1" alt="Developer Telemetry &amp; Radar" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<!-- ================= 6. ANIMATED FULL-STACK & AI PIPELINE ================= -->
+<p align="center">
+  <img src="./pipeline.svg?v=1" alt="AI, Full-Stack &amp; Mobile Pipeline Architecture" width="100%" />
+</p>
+
+---
+
 <!-- ================= 4. DEVELOPER PROFILE & CORE FOCUS ================= -->
 <table border="0" width="100%" cellpadding="0" cellspacing="0">
   <tr>
